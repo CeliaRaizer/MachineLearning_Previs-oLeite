@@ -1,0 +1,9 @@
+.env
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.db
+backend/fotos/
+# a planilha tem dados reais da propriedade: decida se quer versioná-la
+# dados/*.xlsx
