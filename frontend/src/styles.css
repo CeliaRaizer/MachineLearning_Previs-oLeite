@@ -60,6 +60,9 @@ button.perigo { color: var(--perigo); }
 .seg button { flex: 1; border: 0; background: var(--cartao); color: inherit; font: inherit; cursor: pointer; }
 .seg button.on { background: var(--azul); color: #fff; font-weight: 600; }
 
+.busca { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+.busca input { max-width: 340px; flex: 1 1 220px; }
+.busca .ajuda { margin: 0; }
 .tabela-rolagem { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: .9rem; }
 th { text-align: left; font-size: .75rem; color: var(--suave); font-weight: 600; padding: 8px 10px; border-bottom: 1px solid var(--borda); white-space: nowrap; }
